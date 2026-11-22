@@ -14,5 +14,5 @@ The single folders in this repository add subsequently more and more functionali
 
 | Folder | Short Name | Description |
 | :--- | :--- | :---|
-| `00-tools` | Windows tools | As Yves Roberts original build was based on a mac and runs on linux natuvely, here are some adapted tools to run on Windows |
+| `00-tools` | Windows tools | As Yves Roberts original build was based on a mac and runs on linux natively, here are some adapted tools to run on Windows |
 | `01-hdmi-720x480p` | HDMI 720x480p Mode | This changes the HDMI output from the 640 x 480 @ 60Hz mode running at 25.2 MHz to HDMI 720 x 480p @ 60Hz mode running at the Tang Nano 20k native 27 MHz to show the 320 x 200 grafik display.<br>Adding therewith also a left and right border similar like the Commodore 64 looked in the days. |
