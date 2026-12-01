@@ -16,4 +16,4 @@ The single folders in this repository are subsequently adding more and more func
 | Folder | Short Name | Description |
 | :--- | :--- | :---|
 | [`00-tools`](./00-tools/readme.md) | Windows tools | As Yves Robert's original build was developed on a Mac and runs on Linux natively, here are some adapted tools to run on Windows |
-| `01-hdmi-720x480p` | HDMI 720x480p Mode | This changes the HDMI output from the 640 x 480 @ 60Hz mode running at 25.2 MHz to HDMI 720 x 480p @ 60Hz mode running at the Tang Nano 20K native 27 MHz to show the 320 x 200 graphic display.<br>This also adds a left and right border, similar to the look of the Commodore 64 back in the days. |
+| [`01-hdmi-720x480p`](./01-hdmi-720x480p/readme.md) | HDMI 720x480p Mode | This changes the HDMI output from the 640 x 480 @ 60Hz mode running at 25.2 MHz to HDMI 720 x 480p @ 60Hz mode running at the Tang Nano 20K native 27 MHz to show the 320 x 200 graphic display.<br>This also adds a left and right border, similar to the look of the Commodore 64 back in the days. |
