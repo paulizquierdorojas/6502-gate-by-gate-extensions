@@ -1,7 +1,7 @@
 ; =============================================================================
 ; MS BASIC Extension
 ; -----------------------------------------------------------------------------
-; addding 7 graphic commands "CLS", "COLOR, "PLOT", "LINE", "RECT", "OVAL" and "ERASE"
+; addding 7 graphic commands "CLS", "COL", "PLOT", "LINE", "RECT", "OVAL" and "ERASE"
 ; They are added to MS BASIC in the `token.s` file.
 ; =============================================================================
 ; variables
@@ -39,7 +39,7 @@ PX_V    = $02AB         ; Term 'px'              (3 Bytes: $02AB-$02AD)
 PY_V    = $02AE         ; Term 'py'              (3 Bytes: $02AE-$02B0)
 T_TMP   = $02B1         ; 24-Bit Temp Register   (3 Bytes: $02B1-$02B3)
 SQ_CPY  = $02B4         ; Safe storage for squaring routine shift-copy
-FILLING = $02B5         ; 0 = Nur Rahmen (OVAL), 1 = Ausgefüllt (DISC)
+FILLING = $02B5         ; 0 = outline only (OVAL), 1 = filled (DISC)
 Y_TMP   = $02B6         ; used temporaryly for the y value during filling
 
 ; =============================================================================
@@ -71,7 +71,7 @@ no_param:
         jmp $C2F8
 
 ; =============================================================================
-; COLOR - set colors      frist parameter:   0 = foreground
+; COLOR - set colors      first parameter:   0 = foreground
 ;                                            1 = background
 ;                                            2 = foreground all
 ;                                            3 = background all
@@ -190,9 +190,9 @@ val_nok:
         jmp IQERR       ; error "?ILLEGAL QUANTITY ERROR"
 
 validate_solid:
-        cpx #2          ; Vergleiche den Wert in X mit 2
-        bcc solid_ok    ; Wenn X < 2 (also 0 oder 1), ist alles super
-        jmp IQERR       ; Wenn X >= 2, wirf sofort den "?ILLEGAL QUANTITY ERROR"
+        cpx #2          ; compare the value in X with 2
+        bcc solid_ok    ; if X < 2 (i.e. 0 or 1), valid
+        jmp IQERR       ; if X >= 2, throw "?ILLEGAL QUANTITY ERROR"
 solid_ok:
         rts
 
@@ -581,6 +581,7 @@ erase_done:
 
 ; =============================================================================
 ; OVAL x, y, rx, ry, solid   draws an ellipse or filled disc at midpoint (x,y)
+;                            uses Midpoint Ellipse Algorithm
 ; =============================================================================
 DO_ELLIPSE:
         ldy #0          ; Fetch and validate center X/Y
@@ -599,7 +600,7 @@ DO_ELLIPSE:
 
         jsr FRMNUM      ; Fetch "solid" parameter
         jsr CONINT
-        jsr validate_solid ; checks itit is 0 oder 1
+        jsr validate_solid ; checks if it is 0 oder 1
         stx FILLING
         jsr CHRGOT      ; Refresh BASIC flags
 
@@ -725,7 +726,7 @@ ell_p_sub:
         sbc T_TMP+2
         sta P_ERR+2
 
-        ; Step C: Add the missing Lehrbuch-Term (0.25 * RX2) to fix RY < 16 collapse!
+        ; Step C: Add the missing textbook term (0.25 * RX2) to fix RY < 16 collapse!
         ; We approximate 0.25 * RX2 safely by dividing TWO_RX2 by 8 (shifts)
         lda TWO_RX2
         sta T_TMP
