@@ -1,0 +1,70 @@
+// --------------------------------------------------------------------------------
+// Adjusted for the MS BASIC Extension
+// --------------------------------------------------------------------------------
+// Extending to 64 instead of 16 color entries
+// --------------------------------------------------------------------------------
+// One color on each line: two hexadecimal digits for red, two for green, two for blue.
+000000    // C64             0: black
+FFFFFF    //                 1: white
+68372B    //                 2: red
+70A4B2    //                 3: cyan
+6F3D86    //                 4: purple
+588D43    //                 5: green
+352879    //                 6: blue
+B8C76F    //                 7: yellow
+6F4F25    //                 8: orange
+433900    //                 9: brown
+9A6759    //                10: light red
+444444    //                11: dark gray
+6C6C6C    //                12: gray
+9AD284    //                13: light green
+6C5EB5    //                14: light blue
+959595    //                15: light gray
+000000    // ZX Spectrum     0: black
+0000D7    //                 1: blue
+D70000    //                 2: red
+D700D7    //                 3: magenta
+00D700    //                 4: green
+00D7D7    //                 5: cyan
+D7D700    //                 6: yellow
+D7D7D7    //                 7: white
+000000    //                 8: black
+0000FF    //                 9: bright blue
+FF0000    //                10: bright red
+FF00FF    //                11: bright magenta
+00FF00    //                12: bright green
+00FFFF    //                13: bright cyan
+FFFF00    //                14: bright yellow
+FFFFFF    //                15: bright white
+000000    // Apple //e       0: black
+901438    //                 1: dark red
+2424A8    //                 2: dark blue
+B438D8    //                 3: purple
+006C38    //                 4: dark green
+787878    //                 5: dark gray
+0090D8    //                 6: medium blue
+6CC0FF    //                 7: light blue
+485400    //                 8: brown
+D88400    //                 9: orange
+909090    //                10: light gray
+FFA8D8    //                11: pink
+00CC48    //                12: green
+CCD800    //                13: yellow
+6CD8A8    //                14: aqua
+FFFFFF    //                15: white
+16202A    // Modern          0: black
+F4F1E8    //                 1: white
+D9483B    //                 2: red
+3FB8AF    //                 3: cyan
+7C5CBF    //                 4: purple
+5BA84A    //                 5: green
+2F6DB5    //                 6: blue
+F2C94C    //                 7: yellow
+E8891C    //                 8: orange
+7A4B2A    //                 9: brown
+F08A7B    //                10: light red
+3A4753    //                11: dark gray
+7B8794    //                12: gray
+A8D672    //                13: light green
+7DB7E8    //                14: light blue
+C5CED6    //                15: light gray
