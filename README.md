@@ -14,8 +14,8 @@ The individual folders in this repository incrementally add functionality to the
 
 ## Extensions
 
-| Folder | Short Name | Description |
-| :--- | :--- | :---|
-| [`00-tools`](./00-tools/readme.md) | Windows tools | As Yves Robert's original build was developed on a Mac and runs on Linux natively, here are some adapted tools to run on Windows |
-| [`01-hdmi-720x480p`](./01-hdmi-720x480p/readme.md) | HDMI 720x480p Mode | This changes the HDMI output from the 640 x 480 @ 60Hz mode running at 25.2 MHz to HDMI 720 x 480p @ 60Hz mode running at the Tang Nano 20K native 27 MHz to show the 320 x 200 graphic display.<br>This also adds a left and right border, similar to the look of the Commodore 64 back in the days. |
-| [`02-basic-graphic-extension`](./02-basic-graphic-extension/readme.md) | MS BASIC Graphic Extension | This adds new commands to MS BASIC to perform some graphical output.<br>On the hardware side, registers were added to store the border, foreground, and background colors. Furthermore, the palette was expanded to support four 16-color palettes, one of which can be active at a time.|
+| Folder | Short Name | Description | Example |
+| :--- | :--- | :--- | :--- |
+| [`00-tools`](./00-tools/readme.md) | Windows tools | As Yves Robert's original build was developed on a Mac and runs on Linux natively, here are some adapted tools to run on Windows | |
+| [`01-hdmi-720x480p`](./01-hdmi-720x480p/readme.md) | HDMI 720x480p Mode | This changes the HDMI output from the 640 x 480 @ 60Hz mode running at 25.2 MHz to HDMI 720 x 480p @ 60Hz mode running at the Tang Nano 20K native 27 MHz to show the 320 x 200 graphic display.<br>This also adds a left and right border, similar to the look of the Commodore 64 back in the days. | ![Startscreen in 720x480 resolution](./examples/01-hdmi.png) |
+| [`02-basic-graphic-extension`](./02-basic-graphic-extension/readme.md) | MS BASIC Graphic Extension | This adds new commands to MS BASIC to perform some graphical output.<br>On the hardware side, registers were added to store the border, foreground, and background colors. Furthermore, the palette was expanded to support four 16-color palettes, one of which can be active at a time.| ![Example with all new 7 commands](./examples/02-graphic-ext.png) |
