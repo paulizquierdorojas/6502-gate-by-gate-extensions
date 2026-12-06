@@ -2,7 +2,7 @@
 # ==============================================================================
 # Turn a binary file into a Wozmon-style hex dump text file (8 bytes per line).
 #
-#   python3 tools/monhex.py program.bin program.txt [start_addr_hex]
+#   python3 tools/dump.py program.bin program.dump [start_addr_hex]
 #
 # Default start address is 0300.
 #
@@ -14,7 +14,7 @@
 import sys
 
 if len(sys.argv) not in (3, 4):
-    sys.exit("usage: py dump.py input.bin output.txt [start_addr_hex]")
+    sys.exit("usage: py dump.py input.bin output.dump [start_addr_hex]")
 
 start_addr = int(sys.argv[3], 16) if len(sys.argv) == 4 else 0x0300
 
