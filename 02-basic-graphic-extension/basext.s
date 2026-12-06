@@ -4,6 +4,7 @@
 ; addding 7 graphic commands "CLS", "COL", "PLOT", "LINE", "RECT", "OVAL" and "ERASE"
 ; They are added to MS BASIC in the `token.s` file.
 ; =============================================================================
+
 ; variables
 BOCOL   = $8030         ; border color
 FGCOL   = $8031         ; foreground color
