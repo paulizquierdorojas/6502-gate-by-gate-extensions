@@ -342,7 +342,7 @@ nmi:    inc FAST
         .segment "RODATA"
 
 TEXT:   .byte "Our Own 6502, Gate by Gate", 13, 10
-        .byte "Chapter 23: Microsoft BASIC", 13, 10
+        .byte "Microsoft BASIC + Graphic Extenstion", 13, 10
         .byte "D000R starts it.", 13, 10
         .byte 13, 10, 0
         .assert * <= $D000, error, "the monitor must end before $D000, where the BASIC begins"
